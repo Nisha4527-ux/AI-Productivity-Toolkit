@@ -1,0 +1,8 @@
+Test_ID,Prompt_Type,Test_Input,Expected_Output,Actual_Output,Status
+1,Zero-shot,Explain AI,Simple explanation,Simple explanation,Pass
+2,Few-shot,Classify Mango,Fruit,Fruit,Pass
+3,JSON Output,Student Details,Valid JSON,Valid JSON,Pass
+4,Summarization,Long Paragraph,5 Key Points,3 Key Points,Needs Improvement
+5,Classification,Positive Message,Positive,Positive,Pass
+6,Text Generation,Write Email,Professional Email,Professional Email,Pass
+7,Coding Assistance,Calculate Average,Correct Python Code,Correct Python Code,Pass
